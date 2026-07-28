@@ -2,7 +2,7 @@ let operatingSystems = [];
 
 async function loadOperatingSystems() {
 
-    const response = await fetch("http://localhost:3000/api/operating-systems");
+    const response = await fetch("https://os-portfolio-backend-2026.onrender.com/api/operating-systems");
     operatingSystems = await response.json();
 
     displayOS(operatingSystems);
