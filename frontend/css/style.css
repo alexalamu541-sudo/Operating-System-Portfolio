@@ -1,0 +1,300 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#eef2f7;
+}
+
+/* Header */
+
+header{
+background:#0b3d91;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+}
+
+header h1{
+color:white;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* Hero */
+
+.hero{
+height:80vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,60,.7),rgba(0,0,60,.7)),
+url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80");
+background-size:cover;
+background-position:center;
+color:white;
+padding:40px;
+}
+
+.hero h2{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+line-height:1.7;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+background:#00a8ff;
+padding:15px 35px;
+border-radius:6px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Cards */
+
+.cards{
+padding:70px;
+text-align:center;
+}
+
+.cards h2{
+font-size:40px;
+margin-bottom:40px;
+color:#0b3d91;
+}
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#0b3d91;
+margin-bottom:15px;
+}
+
+/* Footer */
+
+footer{
+background:#0b3d91;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+.about{
+    width:80%;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.about h2{
+    color:#0b3d91;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.about h3{
+    margin-top:30px;
+    color:#0b3d91;
+}
+
+.about p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.about ul{
+    margin-top:15px;
+    margin-left:25px;
+}
+
+.about li{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* Contact Page */
+
+.contact{
+    width:60%;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact h2{
+    text-align:center;
+    color:#0b3d91;
+    margin-bottom:15px;
+}
+
+.contact p{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.contact label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:16px;
+}
+
+.contact button{
+    margin-top:20px;
+    width:100%;
+    padding:15px;
+    background:#0b3d91;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.contact button:hover{
+    background:#0056b3;
+}
+#search{
+    width:60%;
+    display:block;
+    margin:20px auto 40px;
+    padding:15px;
+    font-size:18px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.stats{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    flex-wrap:wrap;
+    padding:60px 20px;
+    background:#0b3d91;
+    color:white;
+}
+
+.stat-box{
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:50px;
+    margin-bottom:10px;
+    color:white;
+}
+
+.stat-box p{
+    font-size:18px;
+    color:white;
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .cards {
+        padding: 30px 15px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact {
+        width: 95%;
+    }
+
+    #search {
+        width: 100%;
+    }
+
+    .stats {
+        flex-direction: column;
+    }
+}
